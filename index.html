@@ -371,6 +371,99 @@ h3 { font-size: 1.5rem; line-height: 1.1; letter-spacing: -.025em; font-weight: 
   .tarifs div { flex-direction: column; align-items: flex-start; gap: .25rem; }
   .sources div { grid-template-columns: minmax(0, 1fr); gap: 1.2rem; }
 }
+/* Téléphone, recomposé le 03/12 sur la mesure du site de Tekiyo au même gabarit (texte 13 à 16 px, titres autour de 20 px,
+   une chose par écran, rien près d'un bord) : marges de 30 px, texte courant à 15 px, titres deux crans plus bas, plus de vide. */
+@media (max-width: 640px) {
+  :root { --gut: 30px; }
+  html { font-size: 15px; }
+  .sec { padding-block: 5.8rem; }
+  .ey { font-size: 11.5px; letter-spacing: .2em; margin-bottom: 1.1rem; }
+  h2 { font-size: 1.7rem; line-height: 1.08; letter-spacing: -.032em; }
+  h3 { font-size: 1.2rem; line-height: 1.15; }
+  .lead, .apres { font-size: 1rem; line-height: 1.55; max-width: 19em; margin-inline: auto; }
+  .rythme .lead { margin-top: 2.6rem; }
+
+  .marque .db { width: 26px; }
+  .marque img { height: 30px; }
+  .scene { padding-block: 4.6rem 3.6rem; gap: 2.6rem; }
+  h1 { font-size: 1.95rem; line-height: 1.04; letter-spacing: -.035em; }
+  .sous { margin: 1.1rem auto 0; font-size: 1rem; line-height: 1.5; max-width: 15em; }
+  .devis { border-radius: 20px; padding: 6px; }
+  .entete { padding: 16px 16px 2px; }
+  .entete b { font-size: 11.5px; letter-spacing: .2em; }
+  .entete span { font-size: 13px; }
+  .ligne + .ligne::before { left: 16px; right: 16px; }
+  .tete { padding: 17px 16px; row-gap: 4px; }
+  .nom, .px { font-size: 1.04rem; }
+  .plus { width: 19px; height: 19px; font-size: 10px; }
+  .quoi { font-size: 13.5px; line-height: 1.45; }
+  .dans { padding: 0 16px 18px; font-size: 13.5px; }
+  .total { padding: 17px 16px 18px; }
+  .total .lab { font-size: 1.04rem; }
+  .total .somme { font-size: min(12cqw, 2.6rem); }
+  .total .l2 { font-size: 13px; line-height: 1.5; text-wrap: balance; }
+
+  .semaine { margin-top: 2.6rem; }
+  .semaine .j { font-size: 11.5px; }
+  .semaine .o { width: 62%; }
+  .semaine b { font-size: 12px; font-weight: 500; }
+  .cle { margin-top: 1.9rem; font-size: 13px; gap: .5rem 1.6rem; }
+
+  .duo { gap: 2.4rem; margin-top: 3.4rem; }
+  .duo + .duo { margin-top: 6rem; }
+  .dire h3 { font-size: 1.35rem; line-height: 1.12; letter-spacing: -.03em; max-width: 11em; }
+  .dire p, .duo.web .dire p { font-size: 1rem; line-height: 1.55; max-width: 19em; margin-top: 1rem; }
+  .tag { font-size: 10.5px; letter-spacing: .18em; padding: .5em 1.1em; margin-bottom: 1.1rem; }
+  .vue figcaption { margin: 1.1rem auto 0; font-size: 13px; line-height: 1.5; max-width: 19em; }
+  .vue.ap figcaption { font-weight: 500; }
+
+  /* l'accueil « Après » : un écran de téléphone, l'image plein cadre, un titre et deux portes */
+  .duo.web .vue.ap .cadre { width: min(100%, 17.6rem); margin-inline: auto; aspect-ratio: 9 / 18; border-radius: 2.1rem; }
+  .acc { --q: 3.55cqw; }
+  .acc .sc { inset: 1.9cqw; border-radius: 1.75rem; }
+  .acc .ph { inset: 0; height: 100%; object-position: 50% 50%; }
+  .acc .sc::before { background: linear-gradient(0deg, rgba(5, 6, 9, .95) 0%, rgba(5, 6, 9, .82) 20%, rgba(5, 6, 9, .3) 40%, rgba(5, 6, 9, 0) 56%), linear-gradient(180deg, rgba(5, 6, 9, .55) 0%, rgba(5, 6, 9, 0) 18%); }
+  .acc .top { inset: calc(2.2 * var(--q)) calc(2.2 * var(--q)) auto; }
+  .acc .lg { width: calc(10.6 * var(--q)); }
+  .acc .dr .bo { display: none; }
+  .acc .dr .ro { display: grid; width: calc(3.4 * var(--q)); height: calc(3.4 * var(--q)); }
+  .acc .bas { bottom: calc(2.6 * var(--q)); padding-inline: calc(2.2 * var(--q)); }
+  .acc .h { font-size: calc(2.35 * var(--q)); line-height: 1.12; }
+  .acc .s, .acc .li { display: none; }
+  .acc .bt { margin-top: calc(1.9 * var(--q)); width: 100%; flex-direction: column; align-items: stretch; gap: calc(.8 * var(--q)); }
+  .acc .bt .bo { font-size: calc(1.22 * var(--q)); height: calc(3.9 * var(--q)); padding: 0; }
+
+  .prix .lead { margin-top: 1.4rem; }
+  .prix > div:last-child { margin-top: 1.6rem; }
+  .rep { gap: 1.1rem; padding-block: 1.9rem; }
+  .rep .ic { width: 2rem; height: 2rem; font-size: .95rem; }
+  .rep p { font-size: 14px; line-height: 1.55; }
+
+  .choix { margin-top: 2.8rem; gap: 14px; }
+  .carte { padding: 26px 24px 28px; border-radius: 22px; }
+  .carte .num { font-size: 2.5rem; }
+  .carte h3 { margin-top: 1.5rem; font-size: 1.3rem; line-height: 1.12; letter-spacing: -.03em; }
+  .carte > p { font-size: 14px; line-height: 1.55; }
+  .pied { padding-top: 2rem; }
+  .pied b { font-size: 1.15rem; }
+  .pied span, .pied a { font-size: 13.5px; }
+  .tarifs { padding-top: 2rem; }
+  .tarifs div { padding-block: .9rem; }
+  .tarifs span { font-size: 13.5px; }
+  .tarifs s { font-size: 14px; }
+  .tarifs b { font-size: 1.15rem; }
+  .tarifs .pp { gap: .7rem; }
+  .tarifs p { font-size: 13px; line-height: 1.55; }
+
+  .fin { padding-block: 6.4rem 2.4rem; }
+  .fin h2 { max-width: 10.5em; }
+  .fin .q2 { margin-top: 1.4rem; font-size: 1.04rem; line-height: 1.4; font-weight: 400; letter-spacing: -.01em; max-width: 16.5em; }
+  .fin .rien { margin: 2.6rem auto 0; font-size: 13px; max-width: 17em; }
+  .sig { margin-top: 3.2rem; font-size: 14px; }
+  .sig span:last-child { font-size: 12.5px; }
+  .sig .db { width: 4.6rem; }
+  .sources { font-size: 12.5px; }
+}
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 </style>
 </head>
