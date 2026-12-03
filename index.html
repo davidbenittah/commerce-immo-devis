@@ -351,6 +351,7 @@ h3 { font-size: 1.5rem; line-height: 1.1; letter-spacing: -.025em; font-weight: 
   .duo { gap: 1.9rem; margin-top: 3.2rem; }
   .duo + .duo { margin-top: 4.4rem; }
   .dire { gap: 1rem; }
+  .duo.web { grid-template-columns: minmax(0, 1fr); }
   .duo.web .dire { display: block; }
   .duo.web .vue.ap { margin-top: 0; }
   .duo.web .vue.ap .cadre { aspect-ratio: 20 / 29; }
@@ -367,6 +368,7 @@ h3 { font-size: 1.5rem; line-height: 1.1; letter-spacing: -.025em; font-weight: 
   .acc .bt .ro { display: none; }
   .acc .li { font-size: calc(1.15 * var(--q)); }
   .prix > div:last-child { margin-top: .8rem; }
+  .tarifs div { flex-direction: column; align-items: flex-start; gap: .25rem; }
   .sources div { grid-template-columns: minmax(0, 1fr); gap: 1.2rem; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
@@ -628,6 +630,13 @@ h3 { font-size: 1.5rem; line-height: 1.1; letter-spacing: -.025em; font-weight: 
 (() => {
   const racine = document.documentElement;
   racine.classList.add("js");
+  // un lien partagé avec une ancre (#choix) ouvre quand même la page en haut ; les liens internes restent des ancres
+  if (location.hash && location.protocol !== "file:") {
+    history.scrollRestoration = "manual";
+    history.replaceState(null, "", location.pathname + location.search);
+    const haut = () => scrollTo({ top: 0, behavior: "instant" });
+    haut(); addEventListener("load", () => { haut(); setTimeout(haut, 60); }, { once: true });
+  }
   // chaque ligne du devis s'ouvre sur ce qu'elle comprend
   document.querySelectorAll(".ligne").forEach(l => {
     const b = l.querySelector(".tete"), d = l.querySelector(".detail");
