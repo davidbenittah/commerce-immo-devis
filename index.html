@@ -354,19 +354,6 @@ h3 { font-size: 1.5rem; line-height: 1.1; letter-spacing: -.025em; font-weight: 
   .duo.web { grid-template-columns: minmax(0, 1fr); }
   .duo.web .dire { display: block; }
   .duo.web .vue.ap { margin-top: 0; }
-  .duo.web .vue.ap .cadre { aspect-ratio: 20 / 29; }
-  .acc { --q: 2.75cqw; }
-  .acc .sc { inset: 2cqw; }
-  .acc .ph { inset: 0 0 auto 0; height: 70%; object-position: 50% 50%; }
-  .acc .sc::before { background: linear-gradient(0deg, #07080B 0%, #07080B 30%, rgba(7, 8, 11, .82) 42%, rgba(7, 8, 11, 0) 60%), linear-gradient(180deg, rgba(5, 6, 9, .5) 0%, rgba(5, 6, 9, 0) 18%); }
-  .acc .nav, .acc .dr .ro { display: none; }
-  .acc .lg { width: calc(9.6 * var(--q)); }
-  .acc .bas { bottom: calc(3 * var(--q)); padding-inline: calc(2 * var(--q)); }
-  .acc .h { font-size: calc(2.9 * var(--q)); white-space: normal; text-wrap: balance; }
-  .acc .s { font-size: calc(1.24 * var(--q)); max-width: none; }
-  .acc .bt .bo { font-size: calc(1.2 * var(--q)); height: calc(3.6 * var(--q)); padding: 0 calc(1.7 * var(--q)); }
-  .acc .bt .ro { display: none; }
-  .acc .li { font-size: calc(1.15 * var(--q)); }
   .prix > div:last-child { margin-top: .8rem; }
   .tarifs div { flex-direction: column; align-items: flex-start; gap: .25rem; }
   .sources div { grid-template-columns: minmax(0, 1fr); gap: 1.2rem; }
@@ -417,21 +404,8 @@ h3 { font-size: 1.5rem; line-height: 1.1; letter-spacing: -.025em; font-weight: 
   .vue figcaption { margin: 1.1rem auto 0; font-size: 13px; line-height: 1.5; max-width: 19em; }
   .vue.ap figcaption { font-weight: 500; }
 
-  /* l'accueil « Après » : un écran de téléphone, l'image plein cadre, un titre et deux portes */
-  .duo.web .vue.ap .cadre { width: min(100%, 17.6rem); margin-inline: auto; aspect-ratio: 9 / 18; border-radius: 2.1rem; }
-  .acc { --q: 3.55cqw; }
-  .acc .sc { inset: 1.9cqw; border-radius: 1.75rem; }
-  .acc .ph { inset: 0; height: 100%; object-position: 50% 50%; }
-  .acc .sc::before { background: linear-gradient(0deg, rgba(5, 6, 9, .95) 0%, rgba(5, 6, 9, .82) 20%, rgba(5, 6, 9, .3) 40%, rgba(5, 6, 9, 0) 56%), linear-gradient(180deg, rgba(5, 6, 9, .55) 0%, rgba(5, 6, 9, 0) 18%); }
-  .acc .top { inset: calc(2.2 * var(--q)) calc(2.2 * var(--q)) auto; }
-  .acc .lg { width: calc(10.6 * var(--q)); }
-  .acc .dr .bo { display: none; }
-  .acc .dr .ro { display: grid; width: calc(3.4 * var(--q)); height: calc(3.4 * var(--q)); }
-  .acc .bas { bottom: calc(2.6 * var(--q)); padding-inline: calc(2.2 * var(--q)); }
-  .acc .h { font-size: calc(2.35 * var(--q)); line-height: 1.12; }
-  .acc .s, .acc .li { display: none; }
-  .acc .bt { margin-top: calc(1.9 * var(--q)); width: 100%; flex-direction: column; align-items: stretch; gap: calc(.8 * var(--q)); }
-  .acc .bt .bo { font-size: calc(1.22 * var(--q)); height: calc(3.9 * var(--q)); padding: 0; }
+  /* l'accueil « Après » se voit en 16:9, la même page que sur ordinateur (David, 03/12) */
+  .duo.web .vue.ap .cadre { aspect-ratio: 16 / 9; border-radius: .9rem; }
 
   .prix .lead { margin-top: 1.4rem; }
   .prix > div:last-child { margin-top: 1.6rem; }
